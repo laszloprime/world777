@@ -90,5 +90,5 @@ self.addEventListener('fetch',e=>{
 ''' % ver)
 with zipfile.ZipFile(os.path.join(OUT,'abomination-maze.zip'),'w',zipfile.ZIP_DEFLATED) as z:
     for f in FILES: z.write(os.path.join(OUT,f),'abomination-maze/'+f)
-    z.writestr('abomination-maze/README.txt','ABOMINATION MAZE (WORLDS Game 777)\nOpen index.html in a browser to play. Needs no internet.\nTo install: host the folder or use https://alejack77.github.io/world777/ and Add to Home Screen.\n')
+    z.writestr('abomination-maze/README.txt','ABOMINATION MAZE (WORLDS Game 777)\nOpen index.html in a browser to play. Needs no internet.\nTo install: host the folder or use https://laszloprime.github.io/world777/ and Add to Home Screen.\n')
 print('built',ver)
